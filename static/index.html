@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark light"><title>Agent Workbench</title>
+<link rel="stylesheet" href="/static/style.css"><script defer src="/static/app.js"></script>
+</head>
+<body>
+<header class="header"><div class="brand"><div id="logo" class="logo">A</div><div><strong id="brand">Agent</strong><small>WORKBENCH</small></div></div><div class="header-actions"><span id="status" class="status">Connecting…</span><button id="theme" type="button" class="icon-btn" title="Toggle color scheme" aria-label="Toggle color scheme">☀</button><a class="docs" href="/docs" target="_blank" rel="noopener">API docs ↗</a></div></header>
+<main>
+<section class="hero"><div class="eyebrow" id="category"></div><h1 id="headline">Getting ready…</h1><p id="description"></p><div class="features" id="features"></div></section>
+<div class="workspace">
+<section class="panel"><div class="panel-heading"><div><span class="kicker">INPUT</span><h2 id="inputTitle">Your request</h2></div><button class="secondary" id="example" type="button">Load example</button></div>
+<form id="form">
+<div class="fields" id="fields"></div>
+<div class="modebox"><label for="mode">Analysis mode</label><select id="mode"><option value="local">Local • no API key needed</option><option value="ai">Gemini • AI assisted</option></select><p id="modeHint"></p></div>
+<div class="actions"><button id="run" class="primary" type="submit">Analyze <span>→</span></button><button id="reset" type="button" class="secondary">Reset</button></div>
+<p id="error" role="alert" class="error" hidden></p>
+</form>
+</section>
+<section class="panel results"><div class="panel-heading"><div><span class="kicker">OUTPUT</span><h2>Results</h2></div><button class="secondary" id="report" type="button" hidden>Download report</button></div><div id="result" aria-live="polite"><div class="empty"><span class="empty-icon">↳</span><h3>Ready when you are</h3><p>Enter your details or load a sample, then run the analysis to see results here.</p></div></div></section>
+</div>
+<footer>Local-first development tool <span>•</span> <span id="footerModel"></span> <span>•</span> AI output requires review</footer>
+</main>
+</body>
+</html>

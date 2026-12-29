@@ -1,0 +1,4 @@
+{
+  "text": "Project SQLAgent is a local-first application that translates natural language into SQL. The backend uses FastAPI. The database is MySQL.\n\nGemini converts user questions into proposed SQL queries. All queries must be validated before use. Read-only database credentials are recommended.\n\nThe team plans to use Docker for a reproducible local development environment.",
+  "question": "What database and backend does SQLAgent use?"
+}

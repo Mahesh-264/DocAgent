@@ -1,0 +1,8 @@
+services:
+  agent:
+    build: .
+    env_file: .env
+    environment:
+      OPEN_BROWSER: "0"
+    ports:
+      - "127.0.0.1:8005:8000"

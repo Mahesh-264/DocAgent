@@ -1,0 +1,5 @@
+Project SQLAgent is a local-first application that translates natural language into SQL. The backend uses FastAPI. The database is MySQL.
+
+Gemini converts user questions into proposed SQL queries. All queries must be validated before use. Read-only database credentials are recommended.
+
+The team plans to use Docker for a reproducible local development environment.

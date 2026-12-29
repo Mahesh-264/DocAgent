@@ -1,0 +1,39 @@
+{
+  "name": "DocAgent",
+  "mark": "P",
+  "category": "DOCUMENT TOOLS / SEARCH & Q&A",
+  "headline": "Get straight to the answer.",
+  "description": "Extract text from documents, locate relevant passages with page references and create useful notes.",
+  "input_title": "Document and question",
+  "action": "Search document",
+  "features": [
+    "PDF and TXT",
+    "Page references",
+    "Extractive summary"
+  ],
+  "ai_task": "Answer the question solely using supplied document passages. Cite the supplied page numbers inline, do not invent information, and explicitly say if the excerpts are insufficient. Provide a concise summary and relevant direct excerpts when useful.",
+  "fields": [
+    {
+      "id": "file",
+      "label": "Upload document",
+      "type": "file",
+      "accept": ".pdf,.txt",
+      "hint": "Up to 5 MB. An uploaded file takes priority over pasted text."
+    },
+    {
+      "id": "text",
+      "label": "Paste document",
+      "type": "textarea",
+      "example": "Project SQLAgent is a local-first application that translates natural language into SQL. The backend uses FastAPI. The database is MySQL.\n\nGemini converts user questions into proposed SQL queries. All queries must be validated before use. Read-only database credentials are recommended.\n\nThe team plans to use Docker for a reproducible local development environment.",
+      "rows": 9,
+      "placeholder": "Or paste the document content…"
+    },
+    {
+      "id": "question",
+      "label": "Ask a question",
+      "type": "text",
+      "example": "What database and backend does SQLAgent use?",
+      "placeholder": "What would you like to know?"
+    }
+  ]
+}
